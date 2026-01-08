@@ -1,3 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">smartcampus</string>
+    <string name="app_name">Smart Campus</string>
+    <string name="umpsa">UMPSA</string>
+    <string name="welcome">Selamat Datang!</string>
+    <string name="your_umpsa_companion">Your UMPSA Companion</string>
+
+    <string name="campus_map">Campus Map</string>
+    <string name="jadual_kelas">Jadual Kelas</string>
+    <string name="qr_scanner">QR Scanner</string>
+    <string name="berita">Berita</string>
+    <string name="lost_found">Lost &amp; Found</string>
+    <string name="step_counter">Step Counter</string>
+    <string name="emergency">Emergency</string>
+    <string name="profile">Profile</string>
+
+    <string name="edit_profile">Edit Profile</string>
+    <string name="nama_penuh">Nama Penuh</string>
+    <string name="no_matrik">No. Matrik</string>
+    <string name="email">Email</string>
+    <string name="no_telefon">No. Telefon</string>
+    <string name="fakulti">Fakulti</string>
+    <string name="program">Program</string>
+
+    <string name="simpan">Simpan Perubahan</string>
+    <string name="batal">Batal</string>
+
+    <string name="feature_in_development">Fitur dalam pembangunan</string>
+    <string name="profile_updated">Profil berjaya dikemas kini</string>
+    <string name="fill_all_fields">Sila isi semua maklumat</string>
 </resources>
