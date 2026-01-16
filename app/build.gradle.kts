@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.smartcampus"
+    namespace = "com.bci3363.smartcampus"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.smartcampus"
+        applicationId = "com.bci3363.smartcampus"
         minSdk = 26
         targetSdk = 34
         versionCode = 1
@@ -38,6 +38,14 @@ dependencies {
     implementation("androidx.constraintlayout:constraintlayout:2.1.4")
     implementation("androidx.cardview:cardview:1.0.0")
     implementation("androidx.recyclerview:recyclerview:1.3.2")
+
+    // ZXing for QR Scanner
+    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
+
+    // Room for database
+    val room_version = "2.6.1"
+    implementation("androidx.room:room-runtime:$room_version")
+    annotationProcessor("androidx.room:room-compiler:$room_version")
 
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test.ext:junit:1.1.5")

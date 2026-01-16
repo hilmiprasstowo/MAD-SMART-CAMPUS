@@ -71,7 +71,8 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
-                            android:text="Muhammad Ali bin Ahmad\nCD22001 - Fakulti Teknologi Maklumat"
+                            android:text="Muhammad Ali bin Ahmad
+CD22001 - Fakulti Teknologi Maklumat"
                             android:textColor="@color/white"
                             android:textSize="12sp"
                             android:alpha="0.9" />
@@ -86,6 +87,7 @@
 
         <!-- Menu Grid -->
         <LinearLayout
+            android:id="@+id/menu_grid"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"

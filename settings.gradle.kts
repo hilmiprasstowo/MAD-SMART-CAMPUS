@@ -19,6 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "smartcampus"
+rootProject.name = "SmartCampus"
 include(":app")
- 

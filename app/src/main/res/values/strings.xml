@@ -28,4 +28,10 @@
     <string name="feature_in_development">Fitur dalam pembangunan</string>
     <string name="profile_updated">Profil berjaya dikemas kini</string>
     <string name="fill_all_fields">Sila isi semua maklumat</string>
+    <string name="app_title">Lost &amp; Found</string>
+    <string name="search_hint">Search for lost items...</string>
+    <string name="report_lost">Report Lost</string>
+    <string name="i_found">I Found</string>
+    <string name="latest_items">Latest Items</string>
+    <string name="search_icon_description">Search Icon</string>
 </resources>
